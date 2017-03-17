@@ -66,9 +66,7 @@ TFS使用tb-common-utils软件包，tb-common-utils包含淘宝使用的基础�
 下载源码
 
 
-
-# svn co -r 18 http://code.taobao.org/svn/tb-common-utils/trunk tb-common-utils
-
+svn co -r 18 http://code.taobao.org/svn/tb-common-utils/trunk tb-common-utils
 
 
 注意： 这里不要checkout最新版本，version18以后的修改导致部分接口不能前向兼容。
@@ -76,9 +74,9 @@ TFS使用tb-common-utils软件包，tb-common-utils包含淘宝使用的基础�
 编译安装
 
 
-# cd tb-common-utils
+cd tb-common-utils
 
-# sh build.sh
+sh build.sh
 
 如果一切顺利，tb-common-utils已经安装成功到$TBLIB_ROOT路径下；如遇到问题请先阅读后面的编译FAQ。
 
@@ -92,21 +90,21 @@ TFS开源用户大都只使用TFS的基本功能，所以这个版本我们默�
 下载源码
 
 
-# svn co http://code.taobao.org/svn/tfs/branches/dev_for_outer_users tfs
+svn co http://code.taobao.org/svn/tfs/branches/dev_for_outer_users tfs
 
 
 编译安装
 
 
-# cd tfs
+cd tfs
 
-# sh build.sh init
+sh build.sh init
 
-# ./configure --prefix=path_to_tfs --with-release
+./configure --prefix=path_to_tfs --with-release
 
-# make
+make
 
-# make install
+make install
 
 --prefix 指定tfs安装路径，默认会被安装到~/tfs_bin目录
 
