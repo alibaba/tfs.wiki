@@ -122,15 +122,18 @@ A: 是的，否则整个项目不能正常编译通过。
 
 
 
+
 Q: 编译TFS过程中出现出现类似tbnet.h:39: fatal error: tbsys.h: No such file or directory的错误提示？
 
 A: 需要先安装tb-common-utils软件包。
 
 
 
+
 Q: 在安装tb-common-utils过程中，提示设置please set TBLIB_ROOT varialbe first!!？
 
 A: 需要先设置TBLIB_ROOT环境变量，再编译安装tb-common-utils。
+
 
 
 
@@ -146,9 +149,11 @@ A: 你需要安装readline库，或在configure时加上--disable-readline参数
 
 
 
+
 Q: 执行./configure时，提示configure: error: tcmalloc link failed (--without-tcmalloc to disable)？
 
 A: 你需要安装tcmalloc库, 或在configure时加上--without-tcmalloc参数，不使用tcmalloc库。
+
 
 
 
@@ -164,15 +169,18 @@ A: 你的系统时32位的，请在64bit Linux编译安装TFS；因为32bit系�
 
 
 
+
 Q: 编译时遇到session_util.cpp:2:23: fatal error: uuid/uuid.h: No such file or directory？
 
 A: 你需要先安装uuid库, 用于生成全局唯一ID, uuid库是e2fsprogs包工具的一部分；
 
 
 
+
 Q: 编译时提示tfs_meta_helper.cpp:15:18: fatal error: zlib.h: No such file or directory？
 
 A: 你需要先安装zlib,用于压缩/解压缩。
+
 
 
 
