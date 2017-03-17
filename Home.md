@@ -123,9 +123,13 @@ A: 是的，否则整个项目不能正常编译通过。
 
 
 
+
+
 Q: 编译TFS过程中出现出现类似tbnet.h:39: fatal error: tbsys.h: No such file or directory的错误提示？
 
 A: 需要先安装tb-common-utils软件包。
+
+
 
 
 
@@ -137,15 +141,21 @@ A: 需要先设置TBLIB_ROOT环境变量，再编译安装tb-common-utils。
 
 
 
+
+
 Q: 编译过程中出现类似警告：格式 ‘%lu’ 需要类型 ‘long unsigned int’，但实参 3 的类型为 ‘size_t’ ？
 
 A: 你的机器使用的应该是32bit OS，如果你坚持要编译，可以自行修改代码或者直接忽略这些警告。
 
 
 
+
+
 Q: 执行./configure时，提示configure: error: readline header files not found, --disable-readline or install gnu readline library?
 
 A: 你需要安装readline库，或在configure时加上--disable-readline参数，不使用readline库。
+
+
 
 
 
@@ -157,9 +167,13 @@ A: 你需要安装tcmalloc库, 或在configure时加上--without-tcmalloc参数�
 
 
 
+
+
 Q: 编译过程中出现大量的错误信息，类似于warnings being treated as error？
 
 A: 请确认在./configure的时候是否加了--with-release参数。
+
+
 
 
 
@@ -170,9 +184,13 @@ A: 你的系统时32位的，请在64bit Linux编译安装TFS；因为32bit系�
 
 
 
+
+
 Q: 编译时遇到session_util.cpp:2:23: fatal error: uuid/uuid.h: No such file or directory？
 
-A: 你需要先安装uuid库, 用于生成全局唯一ID, uuid库是e2fsprogs包工具的一部分；
+A: 你需要先安装uuid库, 用于生成全局唯一ID, uuid库是e2fsprogs包工具的一部分。
+
+
 
 
 
@@ -180,6 +198,8 @@ A: 你需要先安装uuid库, 用于生成全局唯一ID, uuid库是e2fsprogs包
 Q: 编译时提示tfs_meta_helper.cpp:15:18: fatal error: zlib.h: No such file or directory？
 
 A: 你需要先安装zlib,用于压缩/解压缩。
+
+
 
 
 
